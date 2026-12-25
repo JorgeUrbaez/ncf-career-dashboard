@@ -1,0 +1,333 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1450" width="1480" height="1450" font-family="Segoe UI, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="26" font-size="20" font-weight="700" fill="#1f2a37">career_center schema: Symplicity + Handshake (20 tables, 30 foreign keys)</text>
+<path d="M300,324.5 C370,324.5 370,92.5 300,92.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="300" cy="324.5" r="3" fill="#8a94a6"/>
+<polygon points="300,92.5 307,88.5 307,96.5" fill="#8a94a6"/>
+<path d="M400,109.5 C350.0,109.5 350.0,222.5 300,222.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="400" cy="109.5" r="3" fill="#8a94a6"/>
+<polygon points="300,222.5 293,218.5 293,226.5" fill="#8a94a6"/>
+<path d="M670,126.5 C720.0,126.5 720.0,92.5 770,92.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="670" cy="126.5" r="3" fill="#8a94a6"/>
+<polygon points="770,92.5 777,88.5 777,96.5" fill="#8a94a6"/>
+<path d="M670,143.5 C720.0,143.5 720.0,222.5 770,222.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="670" cy="143.5" r="3" fill="#8a94a6"/>
+<polygon points="770,222.5 777,218.5 777,226.5" fill="#8a94a6"/>
+<path d="M670,160.5 C720.0,160.5 720.0,392.5 770,392.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="670" cy="160.5" r="3" fill="#8a94a6"/>
+<polygon points="770,392.5 777,388.5 777,396.5" fill="#8a94a6"/>
+<path d="M1040,409.5 C1110,409.5 1110,92.5 1040,92.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="1040" cy="409.5" r="3" fill="#8a94a6"/>
+<polygon points="1040,92.5 1047,88.5 1047,96.5" fill="#8a94a6"/>
+<path d="M400,429.5 C350.0,429.5 350.0,222.5 300,222.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="400" cy="429.5" r="3" fill="#8a94a6"/>
+<polygon points="300,222.5 293,218.5 293,226.5" fill="#8a94a6"/>
+<path d="M670,446.5 C905.0,446.5 905.0,92.5 1140,92.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="670" cy="446.5" r="3" fill="#8a94a6"/>
+<polygon points="1140,92.5 1147,88.5 1147,96.5" fill="#8a94a6"/>
+<path d="M670,463.5 C720.0,463.5 720.0,692.5 770,692.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="670" cy="463.5" r="3" fill="#8a94a6"/>
+<polygon points="770,692.5 777,688.5 777,696.5" fill="#8a94a6"/>
+<path d="M1140,919.5 C905.0,919.5 905.0,412.5 670,412.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="1140" cy="919.5" r="3" fill="#8a94a6"/>
+<polygon points="670,412.5 663,408.5 663,416.5" fill="#8a94a6"/>
+<path d="M1140,936.5 C1090.0,936.5 1090.0,692.5 1040,692.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="1140" cy="936.5" r="3" fill="#8a94a6"/>
+<polygon points="1040,692.5 1033,688.5 1033,696.5" fill="#8a94a6"/>
+<path d="M400,709.5 C350.0,709.5 350.0,222.5 300,222.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="400" cy="709.5" r="3" fill="#8a94a6"/>
+<polygon points="300,222.5 293,218.5 293,226.5" fill="#8a94a6"/>
+<path d="M670,726.5 C905.0,726.5 905.0,92.5 1140,92.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="670" cy="726.5" r="3" fill="#8a94a6"/>
+<polygon points="1140,92.5 1147,88.5 1147,96.5" fill="#8a94a6"/>
+<path d="M400,743.5 C350.0,743.5 350.0,612.5 300,612.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="400" cy="743.5" r="3" fill="#8a94a6"/>
+<polygon points="300,612.5 293,608.5 293,616.5" fill="#8a94a6"/>
+<path d="M400,1009.5 C350.0,1009.5 350.0,222.5 300,222.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="400" cy="1009.5" r="3" fill="#8a94a6"/>
+<polygon points="300,222.5 293,218.5 293,226.5" fill="#8a94a6"/>
+<path d="M400,1026.5 C350.0,1026.5 350.0,612.5 300,612.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="400" cy="1026.5" r="3" fill="#8a94a6"/>
+<polygon points="300,612.5 293,608.5 293,616.5" fill="#8a94a6"/>
+<path d="M670,1043.5 C720.0,1043.5 720.0,692.5 770,692.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="670" cy="1043.5" r="3" fill="#8a94a6"/>
+<polygon points="770,692.5 777,688.5 777,696.5" fill="#8a94a6"/>
+<path d="M400,1184.5 C350.0,1184.5 350.0,222.5 300,222.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="400" cy="1184.5" r="3" fill="#8a94a6"/>
+<polygon points="300,222.5 293,218.5 293,226.5" fill="#8a94a6"/>
+<path d="M400,1201.5 C350.0,1201.5 350.0,742.5 300,742.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="400" cy="1201.5" r="3" fill="#8a94a6"/>
+<polygon points="300,742.5 293,738.5 293,746.5" fill="#8a94a6"/>
+<path d="M670,1218.5 C720.0,1218.5 720.0,692.5 770,692.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="670" cy="1218.5" r="3" fill="#8a94a6"/>
+<polygon points="770,692.5 777,688.5 777,696.5" fill="#8a94a6"/>
+<path d="M400,1354.5 C350.0,1354.5 350.0,222.5 300,222.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="400" cy="1354.5" r="3" fill="#8a94a6"/>
+<polygon points="300,222.5 293,218.5 293,226.5" fill="#8a94a6"/>
+<path d="M670,1371.5 C720.0,1371.5 720.0,692.5 770,692.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="670" cy="1371.5" r="3" fill="#8a94a6"/>
+<polygon points="770,692.5 777,688.5 777,696.5" fill="#8a94a6"/>
+<path d="M1410,469.5 C1480,469.5 1480,92.5 1410,92.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="1410" cy="469.5" r="3" fill="#8a94a6"/>
+<polygon points="1410,92.5 1417,88.5 1417,96.5" fill="#8a94a6"/>
+<path d="M1140,486.5 C1090.0,486.5 1090.0,692.5 1040,692.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="1140" cy="486.5" r="3" fill="#8a94a6"/>
+<polygon points="1040,692.5 1033,688.5 1033,696.5" fill="#8a94a6"/>
+<path d="M1140,503.5 C1090.0,503.5 1090.0,222.5 1040,222.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="1140" cy="503.5" r="3" fill="#8a94a6"/>
+<polygon points="1040,222.5 1033,218.5 1033,226.5" fill="#8a94a6"/>
+<path d="M1140,520.5 C1090.0,520.5 1090.0,392.5 1040,392.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="1140" cy="520.5" r="3" fill="#8a94a6"/>
+<polygon points="1040,392.5 1033,388.5 1033,396.5" fill="#8a94a6"/>
+<path d="M1410,749.5 C1480,749.5 1480,92.5 1410,92.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="1410" cy="749.5" r="3" fill="#8a94a6"/>
+<polygon points="1410,92.5 1417,88.5 1417,96.5" fill="#8a94a6"/>
+<path d="M1140,766.5 C1090.0,766.5 1090.0,692.5 1040,692.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="1140" cy="766.5" r="3" fill="#8a94a6"/>
+<polygon points="1040,692.5 1033,688.5 1033,696.5" fill="#8a94a6"/>
+<path d="M1410,299.5 C1480,299.5 1480,92.5 1410,92.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="1410" cy="299.5" r="3" fill="#8a94a6"/>
+<polygon points="1410,92.5 1417,88.5 1417,96.5" fill="#8a94a6"/>
+<path d="M1410,126.5 C1480,126.5 1480,282.5 1410,282.5" fill="none" stroke="#8a94a6" stroke-width="1.2" opacity="0.75"/>
+<circle cx="1410" cy="126.5" r="3" fill="#8a94a6"/>
+<polygon points="1410,282.5 1417,278.5 1417,286.5" fill="#8a94a6"/>
+<rect x="30" y="40" width="270" height="101" rx="6" fill="#eef3fb" stroke="#4a6fa5" stroke-width="1.4"/>
+<path d="M30,46 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#4a6fa5"/>
+<text x="40" y="59" font-size="14" font-weight="700" fill="#ffffff">dim_major</text>
+<text x="40" y="76" font-size="10.5" font-style="italic" fill="#e8eef9">reference</text>
+<text x="40" y="97" font-size="11.5" font-weight="700" fill="#1f2a37">PK major_id</text>
+<text x="40" y="114" font-size="11.5" font-weight="400" fill="#1f2a37">major_name</text>
+<text x="40" y="131" font-size="11.5" font-weight="400" fill="#1f2a37">department</text>
+<rect x="30" y="170" width="270" height="356" rx="6" fill="#eef3fb" stroke="#4a6fa5" stroke-width="1.4"/>
+<path d="M30,176 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#4a6fa5"/>
+<text x="40" y="189" font-size="14" font-weight="700" fill="#ffffff">dim_student</text>
+<text x="40" y="206" font-size="10.5" font-style="italic" fill="#e8eef9">Symplicity + Handshake + FDS</text>
+<text x="40" y="227" font-size="11.5" font-weight="700" fill="#1f2a37">PK student_id</text>
+<text x="40" y="244" font-size="11.5" font-weight="400" fill="#12804a">n_number</text>
+<text x="292" y="244" font-size="9.5" fill="#6b7280" text-anchor="end">nullable now</text>
+<text x="40" y="261" font-size="11.5" font-weight="400" fill="#1f2a37">first_name / last_name</text>
+<text x="40" y="278" font-size="11.5" font-weight="400" fill="#1f2a37">student_email</text>
+<text x="292" y="278" font-size="9.5" fill="#6b7280" text-anchor="end">unique, join key</text>
+<text x="40" y="295" font-size="11.5" font-weight="400" fill="#1f2a37">symplicity_id</text>
+<text x="40" y="312" font-size="11.5" font-weight="400" fill="#12804a">handshake_id</text>
+<text x="40" y="329" font-size="11.5" font-weight="400" fill="#6b3fa0">FK major_id</text>
+<text x="40" y="346" font-size="11.5" font-weight="400" fill="#1f2a37">class_level / degree_level</text>
+<text x="40" y="363" font-size="11.5" font-weight="400" fill="#1f2a37">status</text>
+<text x="40" y="380" font-size="11.5" font-weight="400" fill="#1f2a37">is_alumnus</text>
+<text x="40" y="397" font-size="11.5" font-weight="400" fill="#1f2a37">graduation_date</text>
+<text x="40" y="414" font-size="11.5" font-weight="400" fill="#12804a">gender</text>
+<text x="40" y="431" font-size="11.5" font-weight="400" fill="#12804a">ethnicity</text>
+<text x="40" y="448" font-size="11.5" font-weight="400" fill="#12804a">visa_status</text>
+<text x="292" y="448" font-size="9.5" fill="#6b7280" text-anchor="end">international</text>
+<text x="40" y="465" font-size="11.5" font-weight="400" fill="#12804a">veteran_status</text>
+<text x="40" y="482" font-size="11.5" font-weight="400" fill="#12804a">first_generation</text>
+<text x="40" y="499" font-size="11.5" font-weight="400" fill="#12804a">athlete_status</text>
+<text x="40" y="516" font-size="11.5" font-weight="400" fill="#1f2a37">created_at</text>
+<rect x="30" y="560" width="270" height="101" rx="6" fill="#eef3fb" stroke="#4a6fa5" stroke-width="1.4"/>
+<path d="M30,566 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#4a6fa5"/>
+<text x="40" y="579" font-size="14" font-weight="700" fill="#ffffff">dim_gradprogram</text>
+<text x="40" y="596" font-size="10.5" font-style="italic" fill="#e8eef9">reference</text>
+<text x="40" y="617" font-size="11.5" font-weight="700" fill="#1f2a37">PK program_id</text>
+<text x="40" y="634" font-size="11.5" font-weight="400" fill="#1f2a37">name</text>
+<text x="40" y="651" font-size="11.5" font-weight="400" fill="#1f2a37">institution</text>
+<rect x="30" y="690" width="270" height="101" rx="6" fill="#eef3fb" stroke="#4a6fa5" stroke-width="1.4"/>
+<path d="M30,696 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#4a6fa5"/>
+<text x="40" y="709" font-size="14" font-weight="700" fill="#ffffff">dim_award</text>
+<text x="40" y="726" font-size="10.5" font-style="italic" fill="#e8eef9">reference</text>
+<text x="40" y="747" font-size="11.5" font-weight="700" fill="#1f2a37">PK award_id</text>
+<text x="40" y="764" font-size="11.5" font-weight="400" fill="#1f2a37">name</text>
+<text x="40" y="781" font-size="11.5" font-weight="400" fill="#1f2a37">description</text>
+<rect x="30" y="820" width="270" height="118" rx="6" fill="#eef3fb" stroke="#4a6fa5" stroke-width="1.4"/>
+<path d="M30,826 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#4a6fa5"/>
+<text x="40" y="839" font-size="14" font-weight="700" fill="#ffffff">dim_mentor</text>
+<text x="40" y="856" font-size="10.5" font-style="italic" fill="#e8eef9">reference (not linked yet)</text>
+<text x="40" y="877" font-size="11.5" font-weight="700" fill="#1f2a37">PK mentor_id</text>
+<text x="40" y="894" font-size="11.5" font-weight="400" fill="#1f2a37">first_name / last_name</text>
+<text x="40" y="911" font-size="11.5" font-weight="400" fill="#1f2a37">email</text>
+<text x="40" y="928" font-size="11.5" font-weight="400" fill="#1f2a37">organization</text>
+<rect x="400" y="40" width="270" height="271" rx="6" fill="#fff5e8" stroke="#c9731a" stroke-width="1.4"/>
+<path d="M400,46 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#c9731a"/>
+<text x="410" y="59" font-size="14" font-weight="700" fill="#ffffff">fact_engagement</text>
+<text x="410" y="76" font-size="10.5" font-style="italic" fill="#e8eef9">Handshake appts + fairs, Symplicity counseling</text>
+<text x="410" y="97" font-size="11.5" font-weight="700" fill="#1f2a37">PK event_id</text>
+<text x="410" y="114" font-size="11.5" font-weight="400" fill="#6b3fa0">FK student_id</text>
+<text x="410" y="131" font-size="11.5" font-weight="400" fill="#6b3fa0">FK event_type_id</text>
+<text x="410" y="148" font-size="11.5" font-weight="400" fill="#6b3fa0">FK staff_id</text>
+<text x="410" y="165" font-size="11.5" font-weight="400" fill="#6b3fa0">FK session_id</text>
+<text x="662" y="165" font-size="9.5" fill="#6b7280" text-anchor="end">attendance of a session</text>
+<text x="410" y="182" font-size="11.5" font-weight="400" fill="#1f2a37">event_date / event_time</text>
+<text x="410" y="199" font-size="11.5" font-weight="400" fill="#1f2a37">kiosk_check_in_time</text>
+<text x="410" y="216" font-size="11.5" font-weight="400" fill="#1f2a37">event_name</text>
+<text x="410" y="233" font-size="11.5" font-weight="400" fill="#12804a">status</text>
+<text x="410" y="250" font-size="11.5" font-weight="400" fill="#12804a">checked_in</text>
+<text x="410" y="267" font-size="11.5" font-weight="400" fill="#1f2a37">cancelled / walk_in</text>
+<text x="410" y="284" font-size="11.5" font-weight="400" fill="#12804a">meeting_format</text>
+<text x="410" y="301" font-size="11.5" font-weight="400" fill="#12804a">source_system / source_record_id</text>
+<rect x="400" y="360" width="270" height="237" rx="6" fill="#fff5e8" stroke="#c9731a" stroke-width="1.4"/>
+<path d="M400,366 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#c9731a"/>
+<text x="410" y="379" font-size="14" font-weight="700" fill="#ffffff">fact_internship</text>
+<text x="410" y="396" font-size="10.5" font-style="italic" fill="#e8eef9">Handshake Experiences</text>
+<text x="410" y="417" font-size="11.5" font-weight="700" fill="#1f2a37">PK internship_id</text>
+<text x="410" y="434" font-size="11.5" font-weight="400" fill="#6b3fa0">FK student_id</text>
+<text x="410" y="451" font-size="11.5" font-weight="400" fill="#6b3fa0">FK employer_id</text>
+<text x="410" y="468" font-size="11.5" font-weight="400" fill="#6b3fa0">FK term_id</text>
+<text x="410" y="485" font-size="11.5" font-weight="400" fill="#1f2a37">for_credit</text>
+<text x="410" y="502" font-size="11.5" font-weight="400" fill="#1f2a37">start_date / end_date</text>
+<text x="410" y="519" font-size="11.5" font-weight="400" fill="#12804a">job_title / job_type</text>
+<text x="410" y="536" font-size="11.5" font-weight="400" fill="#12804a">status / location</text>
+<text x="410" y="553" font-size="11.5" font-weight="400" fill="#12804a">salary</text>
+<text x="410" y="570" font-size="11.5" font-weight="400" fill="#12804a">offer_accepted</text>
+<text x="410" y="587" font-size="11.5" font-weight="400" fill="#12804a">source_system / source_record_id</text>
+<rect x="400" y="640" width="270" height="271" rx="6" fill="#fff5e8" stroke="#1a9e5c" stroke-width="3"/>
+<path d="M400,646 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#c9731a"/>
+<text x="410" y="659" font-size="14" font-weight="700" fill="#ffffff">fact_firstdestination</text>
+<rect x="624" y="646" width="38" height="16" rx="8" fill="#1a9e5c"/>
+<text x="643" y="658" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">NEW</text>
+<text x="410" y="676" font-size="10.5" font-style="italic" fill="#e8eef9">Handshake FDS 2020-2025</text>
+<text x="410" y="697" font-size="11.5" font-weight="700" fill="#1f2a37">PK response_id</text>
+<text x="410" y="714" font-size="11.5" font-weight="400" fill="#6b3fa0">FK student_id</text>
+<text x="410" y="731" font-size="11.5" font-weight="400" fill="#6b3fa0">FK employer_id</text>
+<text x="662" y="731" font-size="9.5" fill="#6b7280" text-anchor="end">nullable</text>
+<text x="410" y="748" font-size="11.5" font-weight="400" fill="#6b3fa0">FK program_id</text>
+<text x="662" y="748" font-size="9.5" fill="#6b7280" text-anchor="end">nullable</text>
+<text x="410" y="765" font-size="11.5" font-weight="400" fill="#1f2a37">survey_round / response_date</text>
+<text x="410" y="782" font-size="11.5" font-weight="400" fill="#1f2a37">outcome</text>
+<text x="410" y="799" font-size="11.5" font-weight="400" fill="#1f2a37">employment_category / type</text>
+<text x="410" y="816" font-size="11.5" font-weight="400" fill="#1f2a37">employer_name / industry</text>
+<text x="410" y="833" font-size="11.5" font-weight="400" fill="#1f2a37">job_function / job_position</text>
+<text x="410" y="850" font-size="11.5" font-weight="400" fill="#1f2a37">salary</text>
+<text x="410" y="867" font-size="11.5" font-weight="400" fill="#1f2a37">found_through_handshake</text>
+<text x="410" y="884" font-size="11.5" font-weight="400" fill="#1f2a37">continuing_ed_school</text>
+<text x="410" y="901" font-size="11.5" font-weight="400" fill="#1f2a37">source_system / source_record_id</text>
+<rect x="400" y="940" width="270" height="152" rx="6" fill="#fff5e8" stroke="#c9731a" stroke-width="1.4"/>
+<path d="M400,946 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#c9731a"/>
+<text x="410" y="959" font-size="14" font-weight="700" fill="#ffffff">fact_gradacceptance</text>
+<text x="410" y="976" font-size="10.5" font-style="italic" fill="#e8eef9">later</text>
+<text x="410" y="997" font-size="11.5" font-weight="700" fill="#1f2a37">PK student_id + program_id + term_id</text>
+<text x="662" y="997" font-size="9.5" fill="#6b7280" text-anchor="end">PK</text>
+<text x="410" y="1014" font-size="11.5" font-weight="400" fill="#6b3fa0">FK student_id</text>
+<text x="410" y="1031" font-size="11.5" font-weight="400" fill="#6b3fa0">FK program_id</text>
+<text x="410" y="1048" font-size="11.5" font-weight="400" fill="#6b3fa0">FK term_id</text>
+<text x="410" y="1065" font-size="11.5" font-weight="400" fill="#1f2a37">acceptance_date</text>
+<text x="410" y="1082" font-size="11.5" font-weight="400" fill="#12804a">source_system / source_record_id</text>
+<rect x="400" y="1115" width="270" height="152" rx="6" fill="#fff5e8" stroke="#c9731a" stroke-width="1.4"/>
+<path d="M400,1121 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#c9731a"/>
+<text x="410" y="1134" font-size="14" font-weight="700" fill="#ffffff">fact_studentaward</text>
+<text x="410" y="1151" font-size="10.5" font-style="italic" fill="#e8eef9">later</text>
+<text x="410" y="1172" font-size="11.5" font-weight="700" fill="#1f2a37">PK student_id + award_id + term_id</text>
+<text x="662" y="1172" font-size="9.5" fill="#6b7280" text-anchor="end">PK</text>
+<text x="410" y="1189" font-size="11.5" font-weight="400" fill="#6b3fa0">FK student_id</text>
+<text x="410" y="1206" font-size="11.5" font-weight="400" fill="#6b3fa0">FK award_id</text>
+<text x="410" y="1223" font-size="11.5" font-weight="400" fill="#6b3fa0">FK term_id</text>
+<text x="410" y="1240" font-size="11.5" font-weight="400" fill="#1f2a37">amount_awarded / award_date</text>
+<text x="410" y="1257" font-size="11.5" font-weight="400" fill="#12804a">source_system / source_record_id</text>
+<rect x="400" y="1285" width="270" height="135" rx="6" fill="#fff5e8" stroke="#c9731a" stroke-width="1.4"/>
+<path d="M400,1291 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#c9731a"/>
+<text x="410" y="1304" font-size="14" font-weight="700" fill="#ffffff">fact_studyabroad</text>
+<text x="410" y="1321" font-size="10.5" font-style="italic" fill="#e8eef9">later</text>
+<text x="410" y="1342" font-size="11.5" font-weight="700" fill="#1f2a37">PK participation_id</text>
+<text x="410" y="1359" font-size="11.5" font-weight="400" fill="#6b3fa0">FK student_id</text>
+<text x="410" y="1376" font-size="11.5" font-weight="400" fill="#6b3fa0">FK term_id</text>
+<text x="410" y="1393" font-size="11.5" font-weight="400" fill="#1f2a37">program_name / location</text>
+<text x="410" y="1410" font-size="11.5" font-weight="400" fill="#12804a">source_system / source_record_id</text>
+<rect x="770" y="40" width="270" height="101" rx="6" fill="#eef3fb" stroke="#4a6fa5" stroke-width="1.4"/>
+<path d="M770,46 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#4a6fa5"/>
+<text x="780" y="59" font-size="14" font-weight="700" fill="#ffffff">dim_eventtype</text>
+<text x="780" y="76" font-size="10.5" font-style="italic" fill="#e8eef9">reference</text>
+<text x="780" y="97" font-size="11.5" font-weight="700" fill="#1f2a37">PK event_type_id</text>
+<text x="780" y="114" font-size="11.5" font-weight="400" fill="#1f2a37">subtype</text>
+<text x="780" y="131" font-size="11.5" font-weight="400" fill="#1f2a37">category</text>
+<rect x="770" y="170" width="270" height="135" rx="6" fill="#eef3fb" stroke="#4a6fa5" stroke-width="1.4"/>
+<path d="M770,176 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#4a6fa5"/>
+<text x="780" y="189" font-size="14" font-weight="700" fill="#ffffff">dim_staff</text>
+<text x="780" y="206" font-size="10.5" font-style="italic" fill="#e8eef9">reference</text>
+<text x="780" y="227" font-size="11.5" font-weight="700" fill="#1f2a37">PK staff_id</text>
+<text x="780" y="244" font-size="11.5" font-weight="400" fill="#1f2a37">first_name / last_name</text>
+<text x="780" y="261" font-size="11.5" font-weight="400" fill="#1f2a37">email</text>
+<text x="780" y="278" font-size="11.5" font-weight="400" fill="#1f2a37">staff_type / employment_type</text>
+<text x="780" y="295" font-size="11.5" font-weight="400" fill="#1f2a37">title / active</text>
+<rect x="770" y="340" width="270" height="169" rx="6" fill="#eef3fb" stroke="#1a9e5c" stroke-width="3"/>
+<path d="M770,346 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#4a6fa5"/>
+<text x="780" y="359" font-size="14" font-weight="700" fill="#ffffff">dim_event</text>
+<rect x="994" y="346" width="38" height="16" rx="8" fill="#1a9e5c"/>
+<text x="1013" y="358" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">NEW</text>
+<text x="780" y="376" font-size="10.5" font-style="italic" fill="#e8eef9">Handshake + Symplicity event lists</text>
+<text x="780" y="397" font-size="11.5" font-weight="700" fill="#1f2a37">PK session_id</text>
+<text x="780" y="414" font-size="11.5" font-weight="400" fill="#6b3fa0">FK event_type_id</text>
+<text x="780" y="431" font-size="11.5" font-weight="400" fill="#1f2a37">name</text>
+<text x="780" y="448" font-size="11.5" font-weight="400" fill="#1f2a37">start_date / end_date</text>
+<text x="780" y="465" font-size="11.5" font-weight="400" fill="#1f2a37">host / location</text>
+<text x="780" y="482" font-size="11.5" font-weight="400" fill="#1f2a37">invited / registered / checked_in</text>
+<text x="1032" y="482" font-size="9.5" fill="#6b7280" text-anchor="end">counts</text>
+<text x="780" y="499" font-size="11.5" font-weight="400" fill="#1f2a37">source_system / source_record_id</text>
+<rect x="770" y="640" width="270" height="118" rx="6" fill="#eef3fb" stroke="#4a6fa5" stroke-width="1.4"/>
+<path d="M770,646 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#4a6fa5"/>
+<text x="780" y="659" font-size="14" font-weight="700" fill="#ffffff">dim_term</text>
+<text x="780" y="676" font-size="10.5" font-style="italic" fill="#e8eef9">reference</text>
+<text x="780" y="697" font-size="11.5" font-weight="700" fill="#1f2a37">PK term_id</text>
+<text x="780" y="714" font-size="11.5" font-weight="400" fill="#1f2a37">academic_year</text>
+<text x="780" y="731" font-size="11.5" font-weight="400" fill="#1f2a37">semester</text>
+<text x="780" y="748" font-size="11.5" font-weight="400" fill="#1f2a37">start_date / end_date</text>
+<rect x="1140" y="40" width="270" height="152" rx="6" fill="#eef3fb" stroke="#4a6fa5" stroke-width="1.4"/>
+<path d="M1140,46 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#4a6fa5"/>
+<text x="1150" y="59" font-size="14" font-weight="700" fill="#ffffff">dim_employer</text>
+<text x="1150" y="76" font-size="10.5" font-style="italic" fill="#e8eef9">Handshake employers + Symplicity</text>
+<text x="1150" y="97" font-size="11.5" font-weight="700" fill="#1f2a37">PK employer_id</text>
+<text x="1150" y="114" font-size="11.5" font-weight="400" fill="#1f2a37">name</text>
+<text x="1150" y="131" font-size="11.5" font-weight="400" fill="#6b3fa0">FK primary_contact_id</text>
+<text x="1150" y="148" font-size="11.5" font-weight="400" fill="#12804a">industry</text>
+<text x="1150" y="165" font-size="11.5" font-weight="400" fill="#12804a">employer_size / type</text>
+<text x="1150" y="182" font-size="11.5" font-weight="400" fill="#12804a">handshake_id</text>
+<rect x="1140" y="230" width="270" height="135" rx="6" fill="#eef3fb" stroke="#4a6fa5" stroke-width="1.4"/>
+<path d="M1140,236 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#4a6fa5"/>
+<text x="1150" y="249" font-size="14" font-weight="700" fill="#ffffff">dim_contact</text>
+<text x="1150" y="266" font-size="10.5" font-style="italic" fill="#e8eef9">Handshake contacts</text>
+<text x="1150" y="287" font-size="11.5" font-weight="700" fill="#1f2a37">PK contact_id</text>
+<text x="1150" y="304" font-size="11.5" font-weight="400" fill="#6b3fa0">FK employer_id</text>
+<text x="1150" y="321" font-size="11.5" font-weight="400" fill="#1f2a37">first_name / last_name</text>
+<text x="1150" y="338" font-size="11.5" font-weight="400" fill="#1f2a37">title / email / phone</text>
+<text x="1150" y="355" font-size="11.5" font-weight="400" fill="#12804a">handshake_id</text>
+<rect x="1140" y="400" width="270" height="203" rx="6" fill="#fff5e8" stroke="#c9731a" stroke-width="1.4"/>
+<path d="M1140,406 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#c9731a"/>
+<text x="1150" y="419" font-size="14" font-weight="700" fill="#ffffff">fact_employeractivity</text>
+<text x="1150" y="436" font-size="10.5" font-style="italic" fill="#e8eef9">Handshake fairs / consults</text>
+<text x="1150" y="457" font-size="11.5" font-weight="700" fill="#1f2a37">PK activity_id</text>
+<text x="1150" y="474" font-size="11.5" font-weight="400" fill="#6b3fa0">FK employer_id</text>
+<text x="1150" y="491" font-size="11.5" font-weight="400" fill="#6b3fa0">FK term_id</text>
+<text x="1150" y="508" font-size="11.5" font-weight="400" fill="#6b3fa0">FK staff_id</text>
+<text x="1150" y="525" font-size="11.5" font-weight="400" fill="#6b3fa0">FK session_id</text>
+<text x="1402" y="525" font-size="9.5" fill="#6b7280" text-anchor="end">fair / event</text>
+<text x="1150" y="542" font-size="11.5" font-weight="400" fill="#1f2a37">activity_type</text>
+<text x="1150" y="559" font-size="11.5" font-weight="400" fill="#1f2a37">activity_date</text>
+<text x="1150" y="576" font-size="11.5" font-weight="400" fill="#12804a">status</text>
+<text x="1150" y="593" font-size="11.5" font-weight="400" fill="#12804a">source_system / source_record_id</text>
+<rect x="1140" y="680" width="270" height="152" rx="6" fill="#fff5e8" stroke="#c9731a" stroke-width="1.4"/>
+<path d="M1140,686 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#c9731a"/>
+<text x="1150" y="699" font-size="14" font-weight="700" fill="#ffffff">fact_jobposting</text>
+<text x="1150" y="716" font-size="10.5" font-style="italic" fill="#e8eef9">Handshake / Symplicity jobs</text>
+<text x="1150" y="737" font-size="11.5" font-weight="700" fill="#1f2a37">PK posting_id</text>
+<text x="1150" y="754" font-size="11.5" font-weight="400" fill="#6b3fa0">FK employer_id</text>
+<text x="1150" y="771" font-size="11.5" font-weight="400" fill="#6b3fa0">FK term_id</text>
+<text x="1150" y="788" font-size="11.5" font-weight="400" fill="#1f2a37">date_posted</text>
+<text x="1150" y="805" font-size="11.5" font-weight="400" fill="#1f2a37">applications_count</text>
+<text x="1150" y="822" font-size="11.5" font-weight="400" fill="#12804a">source_system / source_record_id</text>
+<rect x="1140" y="850" width="270" height="135" rx="6" fill="#fff5e8" stroke="#c9731a" stroke-width="1.4"/>
+<path d="M1140,856 a6,6 0 0 1 6,-6 h258 a6,6 0 0 1 6,6 v38 h-270 z" fill="#c9731a"/>
+<text x="1150" y="869" font-size="14" font-weight="700" fill="#ffffff">fact_facultysponsor</text>
+<text x="1150" y="886" font-size="10.5" font-style="italic" fill="#e8eef9">Handshake approval files</text>
+<text x="1150" y="907" font-size="11.5" font-weight="700" fill="#1f2a37">PK faculty_id</text>
+<text x="1150" y="924" font-size="11.5" font-weight="400" fill="#6b3fa0">FK internship_id</text>
+<text x="1150" y="941" font-size="11.5" font-weight="400" fill="#6b3fa0">FK term_id</text>
+<text x="1150" y="958" font-size="11.5" font-weight="400" fill="#1f2a37">faculty_name / course_label</text>
+<text x="1150" y="975" font-size="11.5" font-weight="400" fill="#12804a">source_system / source_record_id</text>
+<rect x="770" y="1010" width="330" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="784" y="1034" font-size="13" font-weight="700" fill="#1f2a37">Legend</text>
+<rect x="784" y="1046" width="18" height="12" fill="#4a6fa5"/><text x="810" y="1056" font-size="11.5" fill="#1f2a37">Dimension table (descriptive)</text>
+<rect x="784" y="1068" width="18" height="12" fill="#c9731a"/><text x="810" y="1078" font-size="11.5" fill="#1f2a37">Fact table (one row per event)</text>
+<rect x="784" y="1090" width="18" height="12" fill="#ffffff" stroke="#1a9e5c" stroke-width="3"/><text x="810" y="1100" font-size="11.5" fill="#1f2a37">New table</text>
+<text x="784" y="1122" font-size="11.5" fill="#12804a">green text = new column</text>
+<text x="784" y="1140" font-size="11.5" fill="#6b3fa0">FK = foreign key (line ends in an arrow at the PK)</text>
+<text x="784" y="1162" font-size="11" fill="#6b7280">source_system = symplicity | handshake | manual;</text>
+<text x="784" y="1177" font-size="11" fill="#6b7280">source_record_id is unique per source_system.</text>
+<text x="784" y="1196" font-size="11" fill="#6b7280">dim_mentor has no foreign keys yet.</text>
+</svg>

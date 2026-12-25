@@ -1,0 +1,41 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.Renviron
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Data: student and staff records (FERPA / personal info). Never commit.
+data/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.db
+*.sqlite
+*.dump
+*.bak
+*.log
+*.zip
+*.ipynb
+
+# Reference data with real staff and mentor names and emails
+scripts/sql/1_build/table_population.sql
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Internal working files
+scratch/
+CLAUDE.md
+.claude/
+correspondence/
+notes/
+submissions/
+BrandKit/
+docs/TODO.md
